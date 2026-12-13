@@ -1,0 +1,10 @@
+Delete these from your project (Phase 7 admin/Supabase):
+  app/admin/            (whole folder)
+  components/admin/     (whole folder)
+  lib/supabase/         (whole folder)
+  lib/validation/admin.ts
+  proxy.ts   (or middleware.ts if you renamed it)
+  supabase/  (whole folder)
+Then run:
+  npm uninstall @supabase/supabase-js @supabase/ssr server-only
+Remove NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY from .env.local.
