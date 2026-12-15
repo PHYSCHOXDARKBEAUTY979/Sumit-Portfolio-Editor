@@ -2,5 +2,5 @@
 export const SITE = {
   showreelUrl: null as string | null,
   showreelPoster: null as string | null,
-  heroImage: null as string | null, // e.g. "/images/hero.jpg"  (portrait 4:5 works best)
+  heroImage: "/image/work/Moody Natural-Light Portrait.png" as string | null, // e.g. "/images/hero.jpg"  (portrait 4:5 works best)
 };

@@ -21,7 +21,7 @@ export const ABOUT: AboutContent = {
   interests: "Placeholder: your creative interests.",
   approach: "Placeholder: how you work with clients.",
   goals: "Placeholder: your professional goals.",
-  photoUrl: null,
+  photoUrl: "/image/work/Sumit.png",
 };
 
 // Your real tools. No skill percentages or certifications.
