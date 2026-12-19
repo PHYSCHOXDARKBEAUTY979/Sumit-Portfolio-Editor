@@ -40,7 +40,7 @@ export const PROJECTS: Project[] = [
     thumbnail: null, 
     gradient: "linear-gradient(140deg,#171717,#4a4339 60%,#c9c2b8)", 
     featured: true, 
-    order: 2 },
+    order: 3 },
 
   { slug: "Transition Reel Bom Diggy Diggy", 
     title: "Transition Reel Bom Diggy Diggy", 
