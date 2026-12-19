@@ -31,6 +31,17 @@ export const PROJECTS: Project[] = [
     featured: true, 
     order: 1},
 
+  { slug: "My Transition reel", 
+    title: "My Transition Reel", 
+    category: "reels", 
+    description: "Placeholder: long-form pacing, chaptering and clean sound.", 
+    tools: ["Capcut"], 
+    videoUrl: "/public/video/My reel .mp4", 
+    thumbnail: null, 
+    gradient: "linear-gradient(140deg,#171717,#4a4339 60%,#c9c2b8)", 
+    featured: true, 
+    order: 1}
+
   { slug: "Transition Reel Bom Diggy Diggy", 
     title: "Transition Reel Bom Diggy Diggy", 
     category: "reels", 
